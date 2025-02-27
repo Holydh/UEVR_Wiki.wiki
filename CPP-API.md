@@ -15,7 +15,7 @@ I strongly suggest to use Dumper7 plugin since it have the cleanest and best out
   
 Look up the targeted function inside the dump and get the information required to add the it to your code.  
 
-![image](https://github.com/user-attachments/assets/2df1b278-5982-4fda-b8a9-feecf8085b43)
+![image](https://github.com/user-attachments/assets/2df1b278-5982-4fda-b8a9-feecf8085b43)  
 ![image](https://github.com/user-attachments/assets/0f0642bb-4ddf-460a-b28b-bd0af6e26160)
 
 Fetch the object on which you want to call the function  
