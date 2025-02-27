@@ -1,6 +1,6 @@
 # Call a specific function from any game - WIP
 
-All function you can see in  
+All functions you can see in  
 UObjectHook > Main > "Specific UObject of your choice" > functions  
 can be called directly from a c++ plugin. You'll first need to find what parameters the targeted function needs and what type it'll return.
 You'll find these information by clicking on the targeted function.  
