@@ -1,7 +1,7 @@
 # Process Event Listener
 Credits to [deterministicj](https://github.com/deterministicj)
 
-The Process Event Listener, once activated, allows to see which functions gets called by the game. Useful to to spot a specific function to hook for exemple.
+The Process Event Listener, once activated, allows to see which functions gets called by the game. Useful to spot a specific function to hook for exemple.
 
 To activate it, tick the checkbox under UEVR > Developer > Process Event Listener
 
