@@ -24,4 +24,4 @@ Fetch the object on which you want to call the function
 
 Call the function :   
 
-
+**ScreenshotRequired
