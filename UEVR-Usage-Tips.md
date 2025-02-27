@@ -7,7 +7,7 @@ To activate it, tick the checkbox under UEVR > Developer > Process Event Listene
 
 ![image](https://github.com/user-attachments/assets/b6c4af5d-b23e-40ae-8d78-302c6e65724d)
 
-You'll then see under all the called function in realtime. (Take a screenshot of your screen if too many functions are called too quickly. Or use something like Cheat Engine to pause the process).
+All the called function will be displayed below in realtime. (Take a screenshot of your screen if too many functions are called too quickly. Or use something like Cheat Engine to pause the process).
 
 You can also check which function of a specific UObject gets called by going directly on that UObject in UObjectHook > Main. Called functions will have a [Called] flag like this : 
 
